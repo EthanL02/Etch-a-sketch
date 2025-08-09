@@ -1,0 +1,14 @@
+.gridContainer{
+    align-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    height: 1000px;
+    width: 1000px;
+}
+
+.gridSquare{
+    background-color: black;
+    height: 100px;
+    flex: 1 0 20%;
+}
